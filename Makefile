@@ -1,5 +1,5 @@
 # Development commands in containers
-.PHONY: build install compile format audit setup sh clean clean-npm
+.PHONY: build install compile format audit bump setup sh clean clean-npm
 
 # Colors when run in terminal
 TTY := $(shell [ -t 0 ] && echo -t)
@@ -29,6 +29,10 @@ format: node_modules/.package-lock.json
 # Fix vulnerable deps
 audit: node_modules/.package-lock.json
 	$(RUN) $(NODE) npm audit fix --audit-level=moderate
+
+# Bump deps to latest minors in package.json
+bump:
+	$(RUN) $(NODE) npm update --save
 
 # Update image, install deps and audit
 setup:
