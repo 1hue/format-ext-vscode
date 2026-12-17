@@ -76,10 +76,10 @@
 		"package": "mkdir -p build && vsce package --out build/"
 	},
 	"devDependencies": {
-		"@types/node": "^26.6.5",
+		"@types/node": "^26.6.12",
 		"@types/vscode": "~1.82.0",
 		"@vscode/vsce": "^4.1.0",
-		"prettier": "^3.9.10",
+		"prettier": "^3.10.3",
 		"typescript": "^7.0.2"
 	},
 	"overrides": {
