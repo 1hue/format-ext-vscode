@@ -2,7 +2,6 @@
 .*/**
 *.vsix
 build/**
-scripts/**
 src/**
 out/**/*.map
 node_modules/**

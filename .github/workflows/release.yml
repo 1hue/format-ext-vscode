@@ -24,7 +24,9 @@ jobs:
       # Version from release tag like v1.2.0
       - run: npm pkg set version="${GITHUB_REF_NAME#v}"
 
-      - run: sh scripts/package.sh
+      - run: npm ci
+
+      - run: npm run package
 
       - uses: actions/upload-artifact@v7
         with:
